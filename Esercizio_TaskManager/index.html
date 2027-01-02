@@ -1,53 +1,29 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./CSS/style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./CSS/style.css" />
     <script src="./JS/TM.js"></script>
     <title>Esercizio TaskManager</title>
-</head>
-<body>
+  </head>
+  <body>
+    <!-- hotbar Logo -->
     <header id="header_TM" class="border_box">
-        <h1>Task Manager</h1>
+      <h1>Task Manager</h1>
     </header>
-
-    <div> <!-- Commenti -->
-    <!-- Home page -->
-    <!-- 
-        * headbar con logo
-        * sidebar con pulsante per aggiungere una bacheca per le task
-        * per creare la bacheca si sieglie:
-            - il titolo
-            - il tema di sfondo o il colore di sfondo
-
-        * al centro della home page c'è una parte con: Le mie bacheche,
-        ogni nuova bacheca creata viene aggiunta a quella lista, 
-    -->
-    
-    
-    <!-- Al interno della bacheca-->
-    <!--
-        * in alto sotto al logo che il titolo della bacheca
-        * sulla bacheca c'è un pulsante per aggiungere una fase di stato per gli elementi 
-        * quando viene aggiunta una nuova fase il pulsante si sposta verso destra  
-        * al interno della nuova fase si puo aggiungere un elemento Task
-        * l'elemento task avra:
-            - un ID*
-            - un titolo*
-            - uno stato*
-            - una descrizione
-    -->
-    </div>
 
     <!-- contenitore della pagina -->
     <div class="container">
-        <!-- hotbar bacheca -->
-        <span id="hotbar">
-            <h1 id="title">bacheca vuota</h1>
-        </span>
-   </div> 
+      <!-- hotbar bacheca -->
+      <span id="hotbar">
+        <h1 id="titleEmptyB">bacheca vuota</h1>
+      </span>
 
-</body>
-<script src="./JS/TM.js"></script>
+      <!-- contenuto bacheca -->
+      <!-- bottone aggiungi lista -->
+      <button id="btnNewList" class="btnNewList">+ Aggiungi Lista</button>
+    </div>
+  </body>
+  <script src="./JS/TM.js"></script>
 </html>
